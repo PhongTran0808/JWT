@@ -1,0 +1,18 @@
+
+POST http://localhost:8005/auth/signup
+Content-Type: application/json
+
+{
+  "fullName": "Test User Account",
+  "email": "testuser@example.com",
+  "password": "password123"
+}
+
+###
+POST http://localhost:8005/auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@example.com",
+  "password": "password123"
+}
